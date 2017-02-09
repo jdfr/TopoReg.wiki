@@ -1,3 +1,5 @@
+[[images/registered.png]]
+
 TopoReg
 =======
 
